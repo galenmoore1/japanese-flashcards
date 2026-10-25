@@ -1,37 +1,32 @@
-小説	しょうせつ	Novel (n)
-趣味	しゅみ	Hobby, pastime
-宇宙人	うちゅうじん	Space alien
-扇子	せんす	Fan (hand, n)
-係の者	かかりのもの	Our person in charge
-お宅	おたく	Home/house (someone's)
-支店	してん	Branch office
-信号	しんごう	Traffic light
-軽い	かるい	Light (adj)
-不思議（な）	ふしぎ（な）	Mysterious
-	おる	いる（Humble)
-参る	まいる	行く、来る　（Humble)
-申す	もうす	言う　（Humble)
-致す	いたす	する　（Humble)
-	いただく	食べる、飲む　（Humble)
-	ござる	ある　（Humble)
-	〜ておる	〜ている　（Humble)
-	〜でござる	〜です　（Humble)
-頂く	いただく	もらう　（Humble)
-伺う	うかがう	Visit; Ask (Humble, Place or person に）
-曲がる	まがる	To turn (Corner を、Direction に）
-戻る	もどる	To return, to come back
-差し上げる	さしあげる	あげる（Humble)
-聞こえる	きこえる	To be audible　（V. int.)
-伝える	つたえる	To convey a message (person に）
-待たせる	またせる	To keep someone waiting (~を）
-交換する	こうかんする	To exchange (XとYを）
-返品する	へんぴんする	To return (merchandise)
-生活する	せいかつする	To lead a life
-	〜みたいなX	X like ~
-	また	Again
-	では	Well then (polite)
-誠に	まことに	Really (very polite)
-	よろしかったら	If it is OK (polite)
-	かしこまりました	Certainly
-失礼しました	しつれいしました	I am very sorry
-申し訳ありません	もうしわけありません	You have my apologies (polite)
+	ちかん	Groper, pervert
+泥棒	どろぼう	Thief, burglar
+犯人	はんにん	Criminal
+同僚	どうりょう	Colleague
+会議	かいぎ	Business meeting; conference
+蚊	か	Mosquito
+文句	もんく	Complaint
+留守	るす	Absence, not at home
+警察	けいさつ	Police; Police station
+政府	せいふ	Government
+授業料	じゅぎょうりょう	Tuition
+環境	かんきょう	Environment
+終電	しゅうでん	Last train
+奥く	おく	To put, lay, place
+包む	つつむ	To wrap, cover
+貼る	はる	To post, to stick
+焼く	やく	To bake, burn, grill
+	やる	To give, (to pets, plants, younger siblings, etc.)
+	ける	To kick
+殴る	なぐる	To strike, hit, punch
+踏む	ふむ	To step on
+刺す	さす	To bite
+盗む	ぬすむ	To steal, rob
+触る	さわる	To touch
+捕まる	つかまる	To be arrested, caught
+	ふる	To turn down, reject, jilt
+	いじめる	To bully
+着替える	きがえる	To change clothes
+	ためる	To save money
+昼寝	ひるね	Nap
+連絡	れんらく	Contact
+	とにかく	Anyway
