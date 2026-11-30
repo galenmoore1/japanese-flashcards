@@ -1,5 +1,5 @@
 受身形	うけみけい	Passive form
-使役系	しえきけい	Causative form
+使役形	しえきけい	Causative form
 使役受身形	しえきうけみけい	Causative-passative form
 過去形	かこけい	Past tense
 普通形	ふつうけい	Normal form
@@ -8,9 +8,9 @@
 自動詞	じどうし	Intransitive verb
 	〜てくる	Get ~, Come to ~
 	~ていく	〜More and more
-	〜んです	Seeking or giving explanation
+	〜んです、〜んですか	Giving or seeking explanation
 	〜ないかなあ	Expressing a wish or desire for〜
-	〜なら	Speaker's judgment or wishes in favor of ~
+	〜なら	If 〜（speaker's judgment or wish in favor)
 	〜と	Usually expected outcome of ~
 	〜Vる/た、〜Nの　ようだ	Expresses a guess
 	〜（V/Adj stem)そうだ	It looks like~
@@ -21,20 +21,20 @@
 	〜（Stem)続ける	Continue ~
 	〜られる	~Was done (passive form)
 	〜に〜られる	〜Was done to the speaker by〜（Suffering passive form)
-	〜させる	I caused ~ (causative form)
+	〜させる	Caused ~ (causative form)
 	〜させられる	Was caused to ~ (causative-passive form)
 	〜させてください	Asking permission to ~
-	開ける（Transitive)	開く（Intransitive)
-	閉める（Transitive)	閉まる（Intransitive）
-	入れる（Transitive)	入る（Intransitive)
-	出す（Transitive)	出る（Intransitive）
+開ける（Transitive)	あける、あく	開く（Intransitive)
+閉める（Transitive)	しめる、しまる	閉まる（Intransitive）
+入れる（Transitive)	いれる、はいる	入る（Intransitive)
+出す（Transitive)	だす、でる	出る（Intransitive）
 	つける（Transitive)	つく（Intransitive)
-	消す（Transitive)	消える（Intransitive)
-	壊す（Transitive)	壊れる（Intransitive)
-	汚す（Transitive)	汚れる（Intransitive)
-	落とす（Transitive)	落ちる（Intransitive)
-	沸かす（Transitive)	沸く（Intransitive)
-	〜（Intransitive V)て居る	Something remains ~ (circumstances)
+消す（Transitive)	けす、きえる	消える（Intransitive)
+壊す（Transitive)	こわす、こわれる	壊れる（Intransitive)
+汚す（Transitive)	よごす、よごれる	汚れる（Intransitive)
+落とす（Transitive)	おとす、おちる	落ちる（Intransitive)
+沸かす（Transitive)	わかす、わく	沸く（Intransitive)
+	〜（Intransitive V)ている	Something remains ~ (circumstances)
 	〜（Transitive V)てある	Have/has done ~ with intent
 溶ける	とける	To melt
 特に	とくに	Especially
