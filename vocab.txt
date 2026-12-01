@@ -6,24 +6,24 @@
 可能形	かのうけい	Potential form
 他動詞	たどうし	Transitive verb
 自動詞	じどうし	Intransitive verb
-	〜てくる	Get ~, Come to ~
+	〜てくる	Is/am getting~, Get ~ (and bring it back)
 	~ていく	〜More and more
 	〜んです、〜んですか	Giving or seeking explanation
 	〜ないかなあ	Expressing a wish or desire for〜
 	〜なら	If 〜（speaker's judgment or wish in favor)
-	〜と	Usually expected outcome of ~
-	〜Vる/た、〜Nの　ようだ	Expresses a guess
+	〜と〜	~usually results in~
+	〜Vる/た、〜Nの　ようだ	I guess that ~
 	〜（V/Adj stem)そうだ	It looks like~
 	〜る/だ　そうだ	I hear that~
 	〜すぎる	Too much of ~
-	〜（Stem)出す	Start ~
-	〜（Stem)終わる	Finish ~
-	〜（Stem)続ける	Continue ~
-	〜られる	~Was done (passive form)
-	〜に〜られる	〜Was done to the speaker by〜（Suffering passive form)
-	〜させる	Caused ~ (causative form)
-	〜させられる	Was caused to ~ (causative-passive form)
-	〜させてください	Asking permission to ~
+	〜（Stem)出す	To start~
+	〜（Stem)終わる	To finish~
+	〜（Stem)続ける	To continue~
+	〜られる	~Is done (passive form)
+	〜に〜られる	〜Is done (to the speaker) by〜（Suffering passive form)
+	〜させる	Cause/causes/allow(s) ~ (causative form)
+	〜させられる	Is/am/are caused/allowed to ~ (causative-passive form)
+	〜させてください	Please allow ~ (asking permission)
 開ける（Transitive)	あける、あく	開く（Intransitive)
 閉める（Transitive)	しめる、しまる	閉まる（Intransitive）
 入れる（Transitive)	いれる、はいる	入る（Intransitive)
@@ -34,7 +34,7 @@
 汚す（Transitive)	よごす、よごれる	汚れる（Intransitive)
 落とす（Transitive)	おとす、おちる	落ちる（Intransitive)
 沸かす（Transitive)	わかす、わく	沸く（Intransitive)
-	〜（Intransitive V)ている	Something remains ~ (circumstances)
+	〜（Intransitive V)ている	Remain/remains ~ (condition)
 	〜（Transitive V)てある	Have/has done ~ with intent
 溶ける	とける	To melt
 特に	とくに	Especially
