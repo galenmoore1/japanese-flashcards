@@ -1,59 +1,32 @@
-受身形	うけみけい	Passive form
-使役形	しえきけい	Causative form
-使役受身形	しえきうけみけい	Causative-passative form
-過去形	かこけい	Past tense
-普通形	ふつうけい	Normal form
-可能形	かのうけい	Potential form
-他動詞	たどうし	Transitive verb
-自動詞	じどうし	Intransitive verb
-	〜てくる	Is/am getting~, Get ~ (and bring it back)
-	~ていく	〜More and more
-	〜んです、〜んですか	Giving or seeking explanation
-	〜ないかなあ	Expressing a wish or desire for〜
-	〜なら	If 〜（speaker's judgment or wish in favor)
-	〜と〜	~usually results in~
-	〜Vる/た、〜Nの　ようだ	I guess that ~
-	〜（V/Adj stem)そうだ	It looks like~
-	〜る/だ　そうだ	I hear that~
-	〜すぎる	Too much of ~
-	〜（Stem)出す	To start~
-	〜（Stem)終わる	To finish~
-	〜（Stem)続ける	To continue~
-	〜られる	~Is done (passive form)
-	〜に〜られる	〜Is done (to the speaker) by〜（Suffering passive form)
-	〜させる	Cause/causes/allow(s) ~ (causative form)
-	〜させられる	Is/am/are caused/allowed to ~ (causative-passive form)
-	〜させてください	Please allow ~ (asking permission)
-開ける（Transitive)	あける、あく	開く（Intransitive)
-閉める（Transitive)	しめる、しまる	閉まる（Intransitive）
-入れる（Transitive)	いれる、はいる	入る（Intransitive)
-出す（Transitive)	だす、でる	出る（Intransitive）
-	つける（Transitive)	つく（Intransitive)
-消す（Transitive)	けす、きえる	消える（Intransitive)
-壊す（Transitive)	こわす、こわれる	壊れる（Intransitive)
-汚す（Transitive)	よごす、よごれる	汚れる（Intransitive)
-落とす（Transitive)	おとす、おちる	落ちる（Intransitive)
-沸かす（Transitive)	わかす、わく	沸く（Intransitive)
-	〜（Intransitive V)ている	Remain/remains ~ (condition)
-	〜（Transitive V)てある	Have/has done ~ with intent
-溶ける	とける	To melt
-特に	とくに	Especially
-〜の時（は/に）	〜のとき（は/に）	Before〜
-〜（の）間に	〜（の）あいだに	During〜
-	ぬぐ	Take off (clothes）
-	〜なくて	Because 〜 didn't happen
-	〜ないで	Without〜、Instead of〜、Please don't〜
-	〜たりしています	〜Happening repeatedly、〜２ or more examples of actions
-	〜ことにする	Have/has determined to〜
-	〜ことにしている	Is/am doing 〜 habitually
-	〜ことになる	〜Is going to be decided
-	〜たことがある	Have/has experienced〜
-	〜る/ないことがある	〜Occasionally occurs
-	〜ないと	I need to〜（Informal)
-	〜してくれたよね	You did ~ for me, didn't you?
-	見える	Can see
-	見られる	Can look
-	聞こえる	Can hear
-	聞ける	Can listen
-	（Verb)〜の	Noun form of a verb
-入院	にゅういん	Hospitalization
+	のど	Throat
+	とどける	To deliver
+	わたす	To give
+受け取る	受けとる	To receive
+植木	うえき	(Planted）trees
+困る	こまる	In trouble
+最近	さいきん	Recently
+	アイロンをかける	To iron (clothes, etc)
+散歩	さんぽ	Stroll (noun)
+	わたる	Cross (the road)
+	ならべる	To line something up (intransitive verb)
+	かぶる	To wear (on one's head)
+	あびる	To bathe
+案内板	あんないばん	Information board
+	〜こと	Be sure to~（Usu. on a sign)
+	〜なくてもかまいません	It's OK not to ~
+	〜てから、〜なければなりません	You can only ~ after you ~
+	ろうか	Corridor
+階段	かいだん	Staircase
+	ところが	However
+	おどろく	To be surprised
+降りる	おりる	To get off
+	しばらく	For a while, for some time
+連絡先	れんらくさき	Contact information
+住所	じゅうしょ	Address
+	〜のうちの	Within〜
+	たおれる	To fall
+	おやつ	Snack　(n.)
+背中	せなか	Back (n.)
+広場	ひろば	Square, plaza
+	にんじん	Carrot
+	にも	Not more than, As I mentioned before
