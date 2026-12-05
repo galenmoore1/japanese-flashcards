@@ -1,32 +1,19 @@
-	のど	Throat
-	とどける	To deliver
-	わたす	To give
-受け取る	受けとる	To receive
-植木	うえき	(Planted）trees
-困る	こまる	In trouble
-最近	さいきん	Recently
-	アイロンをかける	To iron (clothes, etc)
-散歩	さんぽ	Stroll (noun)
-	わたる	Cross (the road)
-	ならべる	To line something up (intransitive verb)
-	かぶる	To wear (on one's head)
-	あびる	To bathe
-案内板	あんないばん	Information board
-	〜こと	Be sure to~（Usu. on a sign)
-	〜なくてもかまいません	It's OK not to ~
-	〜てから、〜なければなりません	You can only ~ after you ~
-	ろうか	Corridor
-階段	かいだん	Staircase
-	ところが	However
-	おどろく	To be surprised
-降りる	おりる	To get off
-	しばらく	For a while, for some time
-連絡先	れんらくさき	Contact information
-住所	じゅうしょ	Address
-	〜のうちの	Within〜
-	たおれる	To fall
-	おやつ	Snack　(n.)
-背中	せなか	Back (n.)
-広場	ひろば	Square, plaza
-	にんじん	Carrot
-	にも	Not more than, As I mentioned before
+	じむしょ	Office
+海岸	かいがん	Seacoast
+見学	けんがく	Study visit, field trip, tour
+工場	こうじょう	Factory
+資料	しりょう	Materials
+	すっかり	Completely
+誘う	さそう	To invite (someone)
+紹介する	しょうかいする	To introduce (someone)
+	やっと	Finally
+	ずっと	All along
+	きっと	Certainly
+	〜される	〜Done to the speaker（するの受身形、Passive)
+	〜させる	Cause to do〜（するの使役形、Causative）
+	〜させられる	Was, is, am caused to do〜（するの使役受身形、Casuative-Passive)
+	じどうはんばいき	Vending machine
+種類	しゅるい	Type, Kind
+	すみません	Excuse me, I'm sorry, Thank you
+輸入	ゆにゅう	Import
+会議	かいぎ	Meeting
